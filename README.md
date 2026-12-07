@@ -17,13 +17,5 @@ Open `report/index.html` in your browser. The report runs locally with its accom
 - `report/`: existing HTML/CSS/JS report and proposed explorer.
 - `presentation/`: final PowerPoint defense deck and presentation instructions.
 
-## Reproduce analysis from the project root
-```sh
-python3 -m pip install -r requirements.txt
-python3 analysis/clean_data.py data/original/ph-spam-marketing-sms.zip data/reproduced_cleaning
-python3 analysis/engineer_features.py data/reproduced_cleaning/cleaned_dataset.csv data/reproduced_features
-python3 analysis/eda/eda.py data/reproduced_features/engineered_features.csv analysis/reproduced_eda
-```
-These commands write to separate directories to preserve existing outputs. The report contains precomputed aggregate data and does not automatically regenerate when the CSVs change.
 
 
