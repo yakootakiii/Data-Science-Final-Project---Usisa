@@ -26,6 +26,4 @@ python3 analysis/eda/eda.py data/reproduced_features/engineered_features.csv ana
 ```
 These commands write to separate directories to preserve existing outputs. The report contains precomputed aggregate data and does not automatically regenerate when the CSVs change.
 
-## Privacy and limitations
-Do not publish the original or cleaned SMS files or quarantine logs publicly. The feature files contain pseudonymous identifiers. The report uses aggregated statistics. Spam labels are not verified fraud labels, and the collection is not nationally representative. Text redaction is uneven, timezone unspecified, and keyword indicators have not been manually validated. Evaluation scores are researcher-defined; Mendeley was not inspected.
-# Data-Science-Final-Project---Usisa
+
