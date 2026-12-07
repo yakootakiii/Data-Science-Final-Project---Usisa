@@ -1,0 +1,5 @@
+category,has_explicit_url,has_domain_like,has_money_reference,has_urgency,has_reward,has_account_security,has_job_offer,has_contact_prompt,has_click_prompt
+ads,56,202,428,28,170,81,0,45,372
+gov,18,24,1,7,2,10,7,20,9
+notifs,1,1,0,0,0,3,0,0,1
+spam,150,215,205,8,422,151,5,35,47

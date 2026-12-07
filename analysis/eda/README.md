@@ -1,0 +1,3 @@
+# Usisa exploratory analysis
+Run `pip install pandas numpy matplotlib` then `python eda.py /path/to/engineered_features.csv`.
+All figures and tables use 8,806 cleaned records or the 1,982 text-eligible records, as applicable. Counts are observations from a limited historical collection, not population estimates. Spam is a source label, not confirmed fraud. Timestamp timezone is unspecified. Text detectors are heuristic and have not been manually validated; category-specific redaction and time imbalance limit comparisons. The message-length boxplot suppresses outlier markers for readability; descriptive CSVs retain all values. No raw text or sender identifiers are exported. Year-category indicators provide sensitivity checks; small strata should not be overinterpreted.

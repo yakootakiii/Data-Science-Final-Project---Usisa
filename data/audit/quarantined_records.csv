@@ -1,0 +1,3 @@
+source_end_line,reason,original_fields
+1982,ambiguous category / unexpected field count,"['2026-01-02 18:55:05', '2026-01-02 18:55:12', 'UnionBank', 'ads', 'notifs', '<REDACTED>']"
+2513,ambiguous category / unexpected field count,"['2026-01-21 19:25:10', '2026-01-21 19:27:44', 'SmartApp', 'ads', 'notifs', '<REDACTED>']"

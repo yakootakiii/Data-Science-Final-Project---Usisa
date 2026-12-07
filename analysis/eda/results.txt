@@ -1,0 +1,289 @@
+
+ categories 
+           records  eligible  share_pct  eligible_pct
+category                                            
+ads          1174      1017  13.331819     86.626917
+gov           146       125   1.657960     85.616438
+notifs       5660        11  64.274358      0.194346
+otp           996         0  11.310470      0.000000
+spam          830       829   9.425392     99.879518
+
+ yearly 
+       records  spam   spam_pct
+year                          
+2022      521    49   9.404990
+2023     2467   306  12.403729
+2024     2247   449  19.982198
+2025     1575    19   1.206349
+2026     1996     7   0.350701
+
+ monthly 
+          records  spam   spam_pct
+month                            
+2022-09        4     2  50.000000
+2022-10      201    16   7.960199
+2022-11      181    21  11.602210
+2022-12      135    10   7.407407
+2023-01      187     1   0.534759
+2023-02      192    10   5.208333
+2023-03      189    13   6.878307
+2023-04      191    32  16.753927
+2023-05      247    44  17.813765
+2023-06      268    21   7.835821
+2023-07      242    19   7.851240
+2023-08      223    23  10.313901
+2023-09      183    43  23.497268
+2023-10      174    33  18.965517
+2023-11      169    21  12.426036
+2023-12      202    46  22.772277
+2024-01      278    69  24.820144
+2024-02      191    51  26.701571
+2024-03      222    80  36.036036
+2024-04      223    77  34.529148
+2024-05      206    50  24.271845
+2024-06      289    70  24.221453
+2024-07      193    43  22.279793
+2024-08      159     2   1.257862
+2024-09      115     2   1.739130
+2024-10      148     2   1.351351
+2024-11      108     2   1.851852
+2024-12      115     1   0.869565
+2025-01      109     0   0.000000
+2025-02      164     0   0.000000
+2025-03      131     0   0.000000
+2025-04      191     0   0.000000
+2025-05      170     3   1.764706
+2025-06      233     1   0.429185
+2025-07      115     0   0.000000
+2025-08       73     8  10.958904
+2025-09       51     7  13.725490
+2025-10       62     0   0.000000
+2025-11       76     0   0.000000
+2025-12      200     0   0.000000
+2026-01      264     0   0.000000
+2026-02      350     2   0.571429
+2026-03      313     2   0.638978
+2026-04      210     1   0.476190
+2026-05      201     0   0.000000
+2026-06      245     0   0.000000
+2026-07      287     2   0.696864
+2026-08      126     0   0.000000
+
+ weekday 
+            records  spam   spam_pct
+weekday                            
+Friday        1340   122   9.104478
+Monday        1390   129   9.280576
+Saturday       909   100  11.001100
+Sunday         917   104  11.341330
+Thursday      1357   130   9.579956
+Tuesday       1378   119   8.635704
+Wednesday     1515   126   8.316832
+
+ hour 
+       records  spam   spam_pct
+hour                          
+0         137    28  20.437956
+1          72    23  31.944444
+2          68    30  44.117647
+3          44    21  47.727273
+4          71    31  43.661972
+5          79    22  27.848101
+6         111    25  22.522523
+7         278    25   8.992806
+8         624    21   3.365385
+9         735    29   3.945578
+10        872    29   3.325688
+11        814    28   3.439803
+12        561    31   5.525847
+13        619    43   6.946688
+14        606    76  12.541254
+15        577    43   7.452340
+16        530    53  10.000000
+17        427    43  10.070258
+18        408    54  13.235294
+19        320    42  13.125000
+20        260    45  17.307692
+21        235    33  14.042553
+22        213    29  13.615023
+23        145    26  17.931034
+
+ time_band 
+            records  spam   spam_pct
+time_band                          
+afternoon     3320   289   8.704819
+evening       1581   229  14.484503
+morning       3434   157   4.571928
+overnight      471   155  32.908705
+
+ sender_type 
+                    records  spam   spam_pct
+sender_type                                
+named_or_other        7972     9   0.112895
+numeric_or_masked      834   821  98.441247
+
+ spam_heatmap 
+ hour           0   1   2   3   4   5   6   7   8   9   10  11  12  13  14  15  16  17  18  19  20  21  22  23
+weekday_index                                                                                                
+0               7   2   1   3   4   2   1   7   4   4   7  10   7   7   8   6   9   4   9   4   9   5   5   4
+1               8   6   6   6   4   5   2   1   4   4   4   2   7   7  10   5   4   8   5   3   5   4   3   6
+2               3   3   5   2   4   2   5   2   2   4   8   4   4   6  13  10  15   8   6   6   6   3   3   2
+3               2   2   5   3   2   4   4   4   5   6   2   6   3   6   9   6   9   7  16   7   8   5   6   3
+4               3   2   6   0   8   5   2   1   2   3   2   4   4   7  13   6   5   4  10  14   8   5   3   5
+5               3   5   3   4   5   1   2   7   3   5   2   1   1   3  18   5   4   4   5   5   4   4   2   4
+6               2   3   4   3   4   3   9   3   1   3   4   1   5   7   5   5   7   8   3   3   5   7   7   2
+
+ indicator_counts 
+           has_explicit_url  has_domain_like  has_money_reference  has_urgency  has_reward  has_account_security  has_job_offer  has_contact_prompt  has_click_prompt
+category                                                                                                                                                            
+ads                     56              202                  428           28         170                    81              0                  45               372
+gov                     18               24                    1            7           2                    10              7                  20                 9
+notifs                   1                1                    0            0           0                     3              0                   0                 1
+spam                   150              215                  205            8         422                   151              5                  35                47
+
+ indicator_rates 
+           has_explicit_url  has_domain_like  has_money_reference  has_urgency  has_reward  has_account_security  has_job_offer  has_contact_prompt  has_click_prompt
+category                                                                                                                                                            
+ads               5.506391        19.862340            42.084562     2.753196   16.715831              7.964602       0.000000            4.424779         36.578171
+gov              14.400000        19.200000             0.800000     5.600000    1.600000              8.000000       5.600000           16.000000          7.200000
+notifs            9.090909         9.090909             0.000000     0.000000    0.000000             27.272727       0.000000            0.000000          9.090909
+spam             18.094089        25.934861            24.728589     0.965018   50.904704             18.214717       0.603136            4.221954          5.669481
+
+ char_count 
+            count        mean         std    min    25%    50%    75%    max
+category                                                                   
+ads       1017.0  240.232055  117.090589    7.0  154.0  198.0  306.0  722.0
+gov        125.0  163.040000   95.548788   66.0  139.0  148.0  157.0  660.0
+notifs      11.0  238.818182   88.682375  153.0  165.0  228.0  262.0  442.0
+spam       829.0  121.522316   41.119727    5.0  100.0  125.0  150.0  407.0
+
+ word_count 
+            count       mean        std   min   25%   50%   75%    max
+category                                                             
+ads       1017.0  43.996067  20.734257   1.0  29.0  37.0  57.0  129.0
+gov        125.0  29.584000  19.040358  14.0  24.0  27.0  28.0  128.0
+notifs      11.0  41.181818  15.929960  25.0  30.0  40.0  44.5   80.0
+spam       829.0  20.986731   6.982799   1.0  17.0  21.0  25.0   64.0
+
+ digit_count 
+            count       mean        std  min  25%   50%   75%   max
+category                                                          
+ads       1017.0  13.315634  11.969518  0.0  2.0  12.0  20.0  59.0
+gov        125.0   2.032000   3.328605  0.0  0.0   0.0   4.0  13.0
+notifs      11.0   3.909091   3.780332  0.0  0.0   4.0   6.5  11.0
+spam       829.0   6.949337   4.563015  0.0  4.0   7.0  10.0  33.0
+
+ exclamation_count 
+            count      mean       std  min  25%  50%  75%  max
+category                                                     
+ads       1017.0  1.101278  1.006166  0.0  0.0  1.0  2.0  8.0
+gov        125.0  0.840000  0.970534  0.0  0.0  1.0  1.0  4.0
+notifs      11.0  0.818182  0.750757  0.0  0.0  1.0  1.0  2.0
+spam       829.0  0.870929  1.129955  0.0  0.0  0.0  2.0  5.0
+
+ uppercase_ratio 
+            count      mean       std       min       25%       50%       75%     max
+category                                                                            
+ads       1017.0  0.166614  0.120623  0.010638  0.081633  0.143750  0.225589  1.0000
+gov        125.0  0.309207  0.355958  0.022222  0.115789  0.144068  0.188976  1.0000
+notifs      11.0  0.049367  0.033166  0.018349  0.024272  0.032520  0.060803  0.1125
+spam       829.0  0.123919  0.156152  0.000000  0.047619  0.084746  0.142857  1.0000
+
+ explicit_url_count 
+            count      mean       std  min  25%  50%  75%  max
+category                                                     
+ads       1017.0  0.056047  0.234364  0.0  0.0  0.0  0.0  2.0
+gov        125.0  0.144000  0.352503  0.0  0.0  0.0  0.0  1.0
+notifs      11.0  0.090909  0.301511  0.0  0.0  0.0  0.0  1.0
+spam       829.0  0.185766  0.401375  0.0  0.0  0.0  0.0  2.0
+
+ spam_cooccurrence 
+                       has_explicit_url  has_domain_like  has_money_reference  has_urgency  has_reward  has_account_security  has_job_offer  has_contact_prompt  has_click_prompt
+has_explicit_url                   150               59                   21            0          98                    51              1                   1                12
+has_domain_like                     59              215                   35            4         114                    45              3                   2                12
+has_money_reference                 21               35                  205            2         105                    13              0                   4                11
+has_urgency                          0                4                    2            8           0                     2              0                   0                 3
+has_reward                          98              114                  105            0         422                    41              1                   4                20
+has_account_security                51               45                   13            2          41                   151              0                   1                16
+has_job_offer                        1                3                    0            0           1                     0              5                   1                 0
+has_contact_prompt                   1                2                    4            0           4                     1              1                  35                 1
+has_click_prompt                    12               12                   11            3          20                    16              0                   1                47
+
+ ads_cooccurrence 
+                       has_explicit_url  has_domain_like  has_money_reference  has_urgency  has_reward  has_account_security  has_job_offer  has_contact_prompt  has_click_prompt
+has_explicit_url                    56               55                   13            1           1                     3              0                   2                30
+has_domain_like                     55              202                   70            3          24                    15              0                   6                72
+has_money_reference                 13               70                  428           17         146                    52              0                  14               148
+has_urgency                          1                3                   17           28          10                     8              0                   0                 8
+has_reward                           1               24                  146           10         170                    23              0                   3                50
+has_account_security                 3               15                   52            8          23                    81              0                   8                20
+has_job_offer                        0                0                    0            0           0                     0              0                   0                 0
+has_contact_prompt                   2                6                   14            0           3                     8              0                  45                16
+has_click_prompt                    30               72                  148            8          50                    20              0                  16               372
+
+ templates 
+           eligible  unique_templates  repeated_within_category
+category                                                      
+ads           1017               856                       245
+gov            125                55                        86
+notifs          11                 9                         4
+spam           829               676                       223
+
+ sender_counts 
+ category
+ads        38
+gov        12
+notifs     20
+otp        19
+spam      796
+
+ read_delay 
+            count        mean         std       min       25%        50%         75%         90%         95%           max
+category                                                                                                                 
+ads       1173.0   79.284157  363.397657  0.016667  1.583333   7.500000   28.150000  125.376667  403.243333   6210.633333
+gov        146.0   44.072374   94.654357  0.050000  1.933333  11.016667   32.816667   87.541667  313.675000    498.316667
+notifs    5657.0   54.975314  482.451475  0.000000  0.200000   1.733333    9.950000   53.983333  190.276667  28610.500000
+otp        996.0    3.646101   53.227036  0.000000  0.016667   0.033333    0.083333    0.591667    3.145833   1523.150000
+spam       830.0  112.891004  257.831250  0.016667  1.887500  11.991667  109.195833  362.786667  487.387500   3533.650000
+date range 2022-09-30 13:01:05 2026-08-20 10:11:47
+month peak          records  spam   spam_pct
+month                            
+2024-03      222    80  36.036036
+2024-04      223    77  34.529148
+2024-06      289    70  24.221453
+2024-01      278    69  24.820144
+2024-02      191    51  26.701571
+spam template max [15, 14, 10, 9, 9]
+spam hours hour
+14    76
+18    54
+16    53
+20    45
+15    43
+Name: count, dtype: int64
+spam co                       has_explicit_url  has_domain_like  has_money_reference  has_urgency  has_reward  has_account_security  has_job_offer  has_contact_prompt  has_click_prompt
+has_explicit_url                   150               59                   21            0          98                    51              1                   1                12
+has_domain_like                     59              215                   35            4         114                    45              3                   2                12
+has_money_reference                 21               35                  205            2         105                    13              0                   4                11
+has_urgency                          0                4                    2            8           0                     2              0                   0                 3
+has_reward                          98              114                  105            0         422                    41              1                   4                20
+has_account_security                51               45                   13            2          41                   151              0                   1                16
+has_job_offer                        1                3                    0            0           1                     0              5                   1                 0
+has_contact_prompt                   1                2                    4            0           4                     1              1                  35                 1
+has_click_prompt                    12               12                   11            3          20                    16              0                   1                47
+
+ year_category_indicators 
+               has_explicit_url      has_domain_like      has_money_reference      has_urgency     has_reward      has_account_security     has_job_offer     has_contact_prompt     has_click_prompt     
+                          size  sum            size  sum                size  sum        size sum       size  sum                 size sum          size sum               size sum             size  sum
+year category                                                                                                                                                                                            
+2022 ads                    79    4              79   33                  79   31          79   3         79   17                   79   7            79   0                 79   0               79   35
+     spam                   48    4              48   20                  48   10          48   2         48   19                   48   5            48   1                 48   3               48    0
+2023 ads                   242   12             242   60                 242  123         242   9        242   58                  242  27           242   0                242   9              242   78
+     spam                  306  132             306  165                 306   67         306   2        306  167                  306  83           306   2                306   3              306   21
+2024 ads                   232   12             232   34                 232   83         232   6        232   23                  232   9           232   0                232  17              232   79
+     spam                  449   14             449   25                 449  128         449   3        449  232                  449  60           449   2                449  28              449   26
+2025 ads                   213   13             213   44                 213   99         213  10        213   47                  213  26           213   0                213  11              213  110
+     spam                   19    0              19    1                  19    0          19   1         19    0                   19   1            19   0                 19   0               19    0
+2026 ads                   251   15             251   31                 251   92         251   0        251   25                  251  12           251   0                251   8              251   70
+     spam                    7    0               7    4                   7    0           7   0          7    4                    7   2             7   0                  7   1                7    0
+calendar months 48

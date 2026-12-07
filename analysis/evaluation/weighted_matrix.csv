@@ -1,0 +1,9 @@
+dataset,application_relevance,philippine_context,temporal_coverage,feature_suitability,data_quality,reproducibility,weighted_score
+weights,25,25,20,15,10,5,
+ph-spam-marketing-sms,5,5,5,5,3,4,95.0
+tagalog-sms,5,5,4,4,4,4,90.0
+philippine-spam-sms,4,5,4,3,4,4,82.0
+uci-sms-spam,4,1,0,3,4,5,47.0
+phiusiil-phishing-url,2,1,0,1,5,5,33.0
+malicious-urls,2,1,0,1,4,4,30.0
+Mendeley (not inspected),N/E,N/E,N/E,N/E,N/E,N/E,N/E

@@ -1,0 +1,46 @@
+feature,definition,scope,dtype
+record_id,Sequential ID in cleaned file order,all records,int64
+date_received,Original cleaned date_received,all records,object
+date_read,Original cleaned date_read,all records,object
+category,Original cleaned category,all records,object
+has_redaction,Original cleaned has_redaction,all records,bool
+is_spam,"Source label is spam, not confirmed fraud",all records,bool
+year,Receipt year,all records,int32
+month,Receipt year-month,all records,object
+date,Receipt calendar date,all records,object
+weekday,Receipt weekday,all records,object
+weekday_index,Monday=0,all records,int32
+hour,Recorded receipt hour; timezone unspecified,all records,int32
+is_weekend,Saturday or Sunday,all records,bool
+time_band,Six-hour receipt interval,all records,category
+has_read_timestamp,Read timestamp present,all records,bool
+read_delay_minutes,Elapsed minutes; missing if read time absent,all records,float64
+sender_type,"Heuristic sender format, not sender authenticity",all records,object
+sender_group,"Stable hashed sender identifier; pseudonymous, not anonymous",all records,object
+text_eligible,No detected REDACTED marker,all records,bool
+visible_explicit_url,Observed regex match: (?i)\b(?:https?\s*:\s*/\s*/|www\s*\.),visible text only; absence may reflect redaction,bool
+has_explicit_url,"Same indicator, null for redacted messages",text_eligible only,boolean
+visible_domain_like,Observed regex match: (?i)\b[a-z0-9][a-z0-9-]*(?:\s*\.\s*[a-z0-9][a-z0-9-]*)*\s*\.\s*(?:com|net|org|ph|info|xyz|top|site|online|link|cc|io|me|co|gov|edu|ly|app|shop|biz)(?![\w-]),visible text only; absence may reflect redaction,bool
+has_domain_like,"Same indicator, null for redacted messages",text_eligible only,boolean
+visible_money_reference,"Observed regex match: (?i)(?:₱|\b(?:php|usd|pesos?)\b|\bP\s*\d|\b\d[\d,.]*\s*(?:php|pesos?)\b)",visible text only; absence may reflect redaction,bool
+has_money_reference,"Same indicator, null for redacted messages",text_eligible only,boolean
+visible_urgency,Observed regex match: (?i)\b(?:urgent|immediately|act now|limited time|last chance|today only|expires? (?:today|soon)|asap|agad|ngayon na|huling pagkakataon)\b,visible text only; absence may reflect redaction,bool
+has_urgency,"Same indicator, null for redacted messages",text_eligible only,boolean
+visible_reward,Observed regex match: (?i)\b(?:prize|reward|winner|won|claim|cashback|bonus|congratulations|premyo|nanalo|gantimpala|libreng)\b,visible text only; absence may reflect redaction,bool
+has_reward,"Same indicator, null for redacted messages",text_eligible only,boolean
+visible_account_security,Observed regex match: (?i)\b(?:verify|verification|password|account|suspended|blocked|security|otp|pin|login|log in|beripikahin)\b,visible text only; absence may reflect redaction,bool
+has_account_security,"Same indicator, null for redacted messages",text_eligible only,boolean
+visible_job_offer,Observed regex match: (?i)\b(?:hiring|job offer|part.time|work from home|daily income|earn money|trabaho|kumikita)\b,visible text only; absence may reflect redaction,bool
+has_job_offer,"Same indicator, null for redacted messages",text_eligible only,boolean
+visible_contact_prompt,Observed regex match: (?i)\b(?:reply|contact|call|message us|text us|whatsapp|telegram|viber|tumawag|magtext)\b,visible text only; absence may reflect redaction,bool
+has_contact_prompt,"Same indicator, null for redacted messages",text_eligible only,boolean
+visible_click_prompt,Observed regex match: (?i)\b(?:click|tap|open the link|visit|i-click|pindutin)\b,visible text only; absence may reflect redaction,bool
+has_click_prompt,"Same indicator, null for redacted messages",text_eligible only,boolean
+char_count,NFKC character count,text_eligible only,float64
+word_count,Unicode word token count,text_eligible only,float64
+digit_count,Digit count,text_eligible only,float64
+exclamation_count,Exclamation marks,text_eligible only,float64
+uppercase_ratio,Uppercase letters / alphabetic characters,text_eligible only,float64
+explicit_url_count,"Count of explicit URL markers, not unique links",text_eligible only,float64
+template_id,"Hash of normalized visible text; heuristic template, not campaign ID",text_eligible only,object
+template_frequency,Occurrences in eligible subset,text_eligible only,Int64

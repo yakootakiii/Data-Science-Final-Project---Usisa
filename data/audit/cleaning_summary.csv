@@ -1,0 +1,8 @@
+metric,count
+original_records,8895
+quarantined,2
+exact_duplicates_removed,87
+retained_records,8806
+missing_date_read,4
+redaction_marker_present,6824
+no_redaction_marker,1982

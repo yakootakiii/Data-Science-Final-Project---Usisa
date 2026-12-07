@@ -1,0 +1,13 @@
+,,has_explicit_url,has_explicit_url,has_domain_like,has_domain_like,has_money_reference,has_money_reference,has_urgency,has_urgency,has_reward,has_reward,has_account_security,has_account_security,has_job_offer,has_job_offer,has_contact_prompt,has_contact_prompt,has_click_prompt,has_click_prompt
+,,size,sum,size,sum,size,sum,size,sum,size,sum,size,sum,size,sum,size,sum,size,sum
+year,category,,,,,,,,,,,,,,,,,,
+2022,ads,79,4,79,33,79,31,79,3,79,17,79,7,79,0,79,0,79,35
+2022,spam,48,4,48,20,48,10,48,2,48,19,48,5,48,1,48,3,48,0
+2023,ads,242,12,242,60,242,123,242,9,242,58,242,27,242,0,242,9,242,78
+2023,spam,306,132,306,165,306,67,306,2,306,167,306,83,306,2,306,3,306,21
+2024,ads,232,12,232,34,232,83,232,6,232,23,232,9,232,0,232,17,232,79
+2024,spam,449,14,449,25,449,128,449,3,449,232,449,60,449,2,449,28,449,26
+2025,ads,213,13,213,44,213,99,213,10,213,47,213,26,213,0,213,11,213,110
+2025,spam,19,0,19,1,19,0,19,1,19,0,19,1,19,0,19,0,19,0
+2026,ads,251,15,251,31,251,92,251,0,251,25,251,12,251,0,251,8,251,70
+2026,spam,7,0,7,4,7,0,7,0,7,4,7,2,7,0,7,1,7,0

@@ -1,0 +1,6 @@
+category,records,eligible,read_times,visible_url,eligible_url,eligible_domain,median_chars,urgency,reward,money
+ads,1174,1017,1173,56,56,202,198.0,28,170,428
+gov,146,125,146,18,18,24,148.0,7,2,1
+notifs,5660,11,5657,1,1,1,228.0,0,0,0
+otp,996,0,996,0,0,0,,0,0,0
+spam,830,829,830,150,150,215,125.0,8,422,205

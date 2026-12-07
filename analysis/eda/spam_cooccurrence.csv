@@ -1,0 +1,10 @@
+,has_explicit_url,has_domain_like,has_money_reference,has_urgency,has_reward,has_account_security,has_job_offer,has_contact_prompt,has_click_prompt
+has_explicit_url,150,59,21,0,98,51,1,1,12
+has_domain_like,59,215,35,4,114,45,3,2,12
+has_money_reference,21,35,205,2,105,13,0,4,11
+has_urgency,0,4,2,8,0,2,0,0,3
+has_reward,98,114,105,0,422,41,1,4,20
+has_account_security,51,45,13,2,41,151,0,1,16
+has_job_offer,1,3,0,0,1,0,5,1,0
+has_contact_prompt,1,2,4,0,4,1,1,35,1
+has_click_prompt,12,12,11,3,20,16,0,1,47
