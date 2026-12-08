@@ -1,2 +1,14 @@
 # Usisa research report
-Extract the ZIP and open index.html in a browser. No server, internet, external libraries or installation are needed. Source links require internet. Edit index.html for prose, style.css for design, script.js for interactions, and data.js for aggregated monthly/category counts and indicator totals. The figures are exported from the completed EDA. No raw SMS, sender identifiers or hashes are included. This is a standalone research report and proposed UI, not a modification of Usisa. The ratings and weights are researcher-defined, and the Mendeley dataset is uninspected. The matrix corrects earlier arithmetic errors: 95, 90, 82, 47, 33, 30. Data analysis provenance: existing project cleaning, feature engineering and EDA outputs. The website can be printed from the header button.
+
+Run the API and report from the repository root:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m uvicorn api:app --reload
+```
+
+Open `http://127.0.0.1:8000` to view the report, or `http://127.0.0.1:8000/docs` for the interactive API documentation. The report loads its aggregate data from `/api/v1/aggregates`; if the API is unavailable, the explorer displays a startup/error message instead of silently using stale data.
+
+The API derives aggregates from `data/engineered_features.csv`. It exposes monthly/category counts and text-eligibility-aware indicator totals, not SMS text, sender identifiers, or message-level records. See the repository README for all endpoints and their intended use. The API is a local research/demo service, not a live threat feed.
+
+`index.html` contains the report content, `style.css` the design, `script.js` the API-backed interactions, and `config.js` the dataset-selection labels and researcher-defined ratings. The figures are exported from the completed EDA. The report can be printed using the header button.
